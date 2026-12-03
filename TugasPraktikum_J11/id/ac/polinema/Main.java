@@ -31,6 +31,10 @@ public class Main {
         bank.addAccount(savings);
         bank.processMonthEnd();
 
+        
+        // langkah 2
+        bank.printHistory("A003");
+
        
     }
 }
